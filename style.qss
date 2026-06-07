@@ -1,0 +1,160 @@
+﻿/* ===== 全局 ===== */
+QWidget {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: "Microsoft YaHei";
+    font-size: 13px;
+}
+
+/* ===== 按钮 ===== */
+QPushButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: #45475a;
+    border: 1px solid #89b4fa;
+}
+
+QPushButton:pressed {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+/* ===== 主要按钮（预约/登录/注册）===== */
+QPushButton#btnBook,
+QPushButton#btnLogin,
+QPushButton#btnRegister {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton#btnBook:hover,
+QPushButton#btnLogin:hover,
+QPushButton#btnRegister:hover {
+    background-color: #b4d0fa;
+}
+
+/* ===== 危险按钮（退出/取消）===== */
+QPushButton#btnLogout,
+QPushButton#btnCancel {
+    background-color: #313244;
+    color: #f38ba8;
+    border: 1px solid #f38ba8;
+}
+
+QPushButton#btnLogout:hover,
+QPushButton#btnCancel:hover {
+    background-color: #f38ba8;
+    color: #1e1e2e;
+}
+
+/* ===== 输入框 ===== */
+QLineEdit {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #89b4fa;
+}
+
+/* ===== 列表 ===== */
+QListWidget {
+    background-color: #181825;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+QListWidget::item {
+    padding: 6px;
+    border-radius: 4px;
+}
+
+QListWidget::item:selected {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+QListWidget::item:hover {
+    background-color: #313244;
+}
+
+/* ===== 标签 ===== */
+QLabel#labelTitle {
+    font-size: 44px;
+    font-weight: bold;
+    font-family: "华文新魏";
+    color: #89b4fa;
+}
+
+QLabel#labelPrice {
+    font-size: 16px;
+    font-weight: bold;
+    color: #a6e3a1;
+}
+
+/* ===== GroupBox ===== */
+QGroupBox {
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    margin-top: 8px;
+    padding-top: 8px;
+    color: #cdd6f4;
+}
+
+/* ===== 日期/时间选择器 ===== */
+QDateEdit, QTimeEdit, QSpinBox {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+/* ===== 单选按钮 ===== */
+QRadioButton {
+    color: #cdd6f4;
+    spacing: 6px;
+}
+
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    border: 2px solid #45475a;
+    background-color: #313244;
+}
+
+QRadioButton::indicator:checked {
+    background-color: #89b4fa;
+    border: 2px solid #89b4fa;
+}
+
+/* ===== 滚动条 ===== */
+QScrollBar:vertical {
+    background: #1e1e2e;
+    width: 8px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical {
+    background: #45475a;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #89b4fa;
+}
